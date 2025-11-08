@@ -1,0 +1,95 @@
+/* style.css */
+
+/* Body uses a dark background and light text for readability */
+body {
+  background-color: #121212; /* Dark background color I chose */
+  color: #eee; /* Light gray text for good contrast */
+  font-family: Arial, sans-serif; /* Simple clean font */
+  margin: 0;
+  padding: 0;
+}
+
+/* Container class for main content with nice padding */
+.container {
+  max-width: 960px;
+  margin: 2rem auto; /* Center horizontally and vertical space */
+  padding: 1rem;
+  background-color: #1e1e1e; /* Slightly lighter background */
+  border-radius: 8px; /* Rounded corners for style */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3); /* Subtle shadow for depth */
+}
+
+/* Header styles */
+h1, h2 {
+  color: #ffcc00; /* Bright yellow accent color */
+  text-align: center;
+}
+
+/* Navigation bar styles */
+nav {
+  background-color: #222; /* Dark nav bar */
+  padding: 0.5rem;
+}
+
+nav a {
+  color: #eee; /* Light links */
+  margin: 0 1rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffcc00; /* Yellow hover highlight */
+}
+
+/* Footer styling */
+footer {
+  background-color: #222;
+  color: #ccc;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  margin-top: 3rem;
+  border-top: 1px solid #444;
+}
+
+/* Form input styles on contact page */
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.2rem;
+  border-radius: 4px;
+  border: none;
+  background-color: #333;
+  color: #eee;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #ffcc00;
+  border: none;
+  color: #121212;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #e6b800;
+}
+
+/* Responsive adjustments for small screens */
+@media (max-width: 600px) {
+  .container {
+    margin: 1rem;
+    padding: 1rem;
+  }
+  nav a {
+    margin: 0 0.5rem;
+    font-size: 0.9rem;
+  }
+}
